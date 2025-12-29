@@ -1,0 +1,37 @@
+
+        :root{
+            --bg:#f3f4f6;
+            --card:#ffffff;
+            --accent:#2563eb;
+            --danger:#ef4444;
+            --muted:#6b7280;
+        }
+        *{box-sizing:border-box}
+        body{
+            font-family: Inter, Roboto, Arial, sans-serif;
+            background: var(--bg);
+            margin:0;padding:20px;
+        }
+        .container{max-width:1000px;margin:20px auto;}
+        .card{
+            background:var(--card);
+            padding:18px;border-radius:10px;box-shadow:0 6px 20px rgba(2,6,23,0.06);margin-bottom:18px;
+        }
+        h1{margin:0 0 10px;font-size:20px}
+        form .row{display:flex;gap:8px;}
+        input[type="text"],input[type="email"]{
+            flex:1;padding:10px;border:1px solid #e5e7eb;border-radius:6px;
+        }
+        button{
+            background:var(--accent);color:white;padding:10px 14px;border:none;border-radius:6px;cursor:pointer;
+        }
+        button.secondary{background:#374151}
+        table{width:100%;border-collapse:collapse;margin-top:12px}
+        th,td{padding:10px;border-bottom:1px solid #eef2f7;text-align:left}
+        .actions a{margin-right:8px;text-decoration:none;color:var(--muted)}
+        .message{padding:8px;background:#ecfccb;color:#365314;border-radius:6px;margin-bottom:12px}
+        .small{font-size:13px;color:var(--muted)}
+        .danger{color:var(--danger)}
+        @media(max-width:700px){
+            form .row{flex-direction:column}
+        }
